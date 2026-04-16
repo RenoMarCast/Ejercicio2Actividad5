@@ -1,18 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="57ffc85e-bf90-47a5-bb85-96906e27acbe" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Actividad5Ejercicio2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Ejercicio2/ComparadorGanancia.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Ejercicio2/Fruta.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Ejercicio2/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Ejercicio2/PeriodoCosecha.java" afterDir="false" />
-    </list>
+    <list default="true" id="57ffc85e-bf90-47a5-bb85-96906e27acbe" name="Changes" comment="Se agrega el codgio del ejercicio 2" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -58,8 +47,16 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1776295024582</updated>
-      <workItem from="1776295026031" duration="4253000" />
+      <workItem from="1776295026031" duration="4553000" />
     </task>
+    <task id="LOCAL-00001" summary="Se agrega el codgio del ejercicio 2">
+      <created>1776314495568</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776314495568</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -75,5 +72,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Se agrega el codgio del ejercicio 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Se agrega el codgio del ejercicio 2" />
   </component>
 </project>
